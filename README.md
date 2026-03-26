@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Sanidhya  👋
+
+🎓 B.Tech Student (CSE) – 1st Year  
+🏫 VIT Bhopal University  
+
+🌱 I am currently learning digital literacy and basic programming.  
+🚀 I hope to build strong coding and problem-solving skills over the next 4 years.
 
 <!--
 **sanidhyawabhitkar2-ops/sanidhyawabhitkar2-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
